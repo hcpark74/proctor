@@ -1,0 +1,7 @@
+AUTH_MATCH_THRESHOLD=0.9
+VISION_MODEL=@cf/meta/llama-3.2-11b-vision-instruct
+CLOUDFLARE_ACCOUNT_ID=replace-with-your-account-id
+REALTIMEKIT_APP_ID=replace-with-your-realtimekit-app-id
+REALTIMEKIT_API_TOKEN=replace-with-your-cloudflare-api-token
+REALTIMEKIT_PRESET_NAME=default
+REALTIMEKIT_DEFAULT_MEETING_ID=cloudproctor-demo-room

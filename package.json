@@ -1,0 +1,32 @@
+{
+  "name": "cloud-proctor-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:frontend\" \"npm:dev:worker\"",
+    "dev:frontend": "vite",
+    "dev:worker": "wrangler dev --port 8788",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@cloudflare/realtimekit-react": "latest",
+    "@mediapipe/tasks-vision": "latest",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "latest",
+    "@types/node": "^24.6.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^5.0.4",
+    "concurrently": "^9.2.1",
+    "typescript": "^5.8.3",
+    "vite": "^7.1.0",
+    "wrangler": "^4.50.0"
+  }
+}

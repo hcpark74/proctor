@@ -1,0 +1,39 @@
+{
+  "name": "cloud-proctor-api",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-04-08",
+  "observability": {
+    "enabled": true
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "AUTH_MATCH_THRESHOLD": "0.9",
+    "VISION_MODEL": "@cf/meta/llama-3.2-11b-vision-instruct",
+    "CLOUDFLARE_ACCOUNT_ID": "YOUR_ACCOUNT_ID",
+    "REALTIMEKIT_APP_ID": "YOUR_REALTIMEKIT_APP_ID",
+    "REALTIMEKIT_PRESET_NAME": "default",
+    "REALTIMEKIT_DEFAULT_MEETING_ID": "cloudproctor-demo-room"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cloud-proctor-db",
+      "database_id": "YOUR_D1_DATABASE_ID",
+      "preview_database_id": "cloud-proctor-db-preview"
+    }
+  ],
+  "vectorize": [
+    {
+      "binding": "VECTORIZE_INDEX",
+      "index_name": "cloud-proctor-face-index"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "EVIDENCE_BUCKET",
+      "bucket_name": "cloud-proctor-evidence"
+    }
+  ]
+}
